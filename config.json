@@ -1,0 +1,8 @@
+{
+  "server": "CPT-PBT-RANDALL",
+  "database": "AdventureWorks2025",
+  "source_table": "Person.Person",
+  "stage_table": "dbo.Person_Stage",
+  "target_table": "dbo.Person_Test",
+  "pipeline_name": "Person Pipeline"
+}
